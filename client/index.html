@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Collaborative Canvas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+  <input id="roomId" placeholder="Enter Room ID">
+  <button id="join">Join</button>
+</div>
+
+<!-- CANVAS -->
+<canvas id="canvas"></canvas>
+
+<!-- BOTTOM BAR -->
+<div class="bottom-bar">
+
+  <!-- UNDO -->
+  <button id="undo">⟲</button>
+
+  <!-- COLORS -->
+  <div class="colors">
+    <span class="color" data-c="#000"></span>
+    <span class="color" data-c="#ff0000"></span>
+    <span class="color" data-c="#00ff00"></span>
+    <span class="color" data-c="#0000ff"></span>
+    <span class="color" data-c="#ffa500"></span>
+  </div>
+
+  <!-- THICKNESS -->
+  <input type="range" id="size" min="1" max="10" value="3">
+
+  <!-- REDO -->
+  <button id="redo">⟳</button>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="websocket.js"></script>
+<script src="canvas.js"></script>
+<script src="main.js"></script>
+
+</body>
+</html>
